@@ -1,0 +1,22 @@
+{
+  "name": "padaria-do-bairro",
+  "version": "1.0.0",
+  "description": "Site institucional da Padaria do Bairro",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "javascript",
+    "padaria",
+    "bakery"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "11.2.0"
+  },
+  "dependencies": {}
+}

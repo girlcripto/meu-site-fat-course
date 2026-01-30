@@ -1,0 +1,21 @@
+{
+  "name": "Padaria do Bairro",
+  "short_name": "Padaria",
+  "description": "Sabor, Tradição e Comunidade desde 1985.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#4a2c2a",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
